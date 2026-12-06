@@ -3,6 +3,7 @@
 An AI-driven contingency rerouting app for China–Malaysia shipments. When a port is congested or an incident delays cargo, it recommends faster alternative routes (other ports, carriers or partial air freight) and shows them on a map with updated ETAs, time saved, cost and model confidence.
 
 EY Young Technology Professional Challenge (YTPC) 2025 team project. 🏆 Top 15 Semi-Finalist.
+
 My role was **Strategic Lead**: I came up with the Malaysia–China trade rerouting idea.
 
 **Tech stack:** SAP Build Apps (low-code), LLM, rule-based optimisation, Google Maps API, searoute API
