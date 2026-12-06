@@ -6,7 +6,9 @@ EY Young Technology Professional Challenge (YTPC) 2025 team project.
 
 🏆 Top 15 Semi-Finalist.
 
+
 My role was **Strategic Lead**: I came up with the Malaysia–China trade rerouting idea.
+
 
 **Tech stack:** SAP Build Apps (low-code), LLM, rule-based optimisation, Google Maps API, searoute API
 
